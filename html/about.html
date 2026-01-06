@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <meta name="author" content="Help, I Lost My Shoe">
+        <meta name="robots" content="noindex, nofollow">
+        <title>CollegeIns - About</title>
+        <link href="../css/style.css" rel="stylesheet" type="text/css">
+        <style>
+            button[hidden]{
+                display: none;
+            }
+        </style>
+    </head>
+
+    <body onload="display()">
+        <div class="title-grid">
+            <div class="title-bar">
+                <div class="title-item-1">
+                    <h1>About | <a href="../index.html"><img class="logo" src="../images/collegeins-logo.png" alt="CollegeIns logo"></a></h1>
+                    <button class="title-button" onclick="location.href='../index.html'">Home</button>
+                    <button class="title-button" onclick="location.href='./dashboard.html'">Dashboard</button>
+                    <button class="title-button" id="post-login-1" onclick="location.href='./summary.html'" hidden>Summary</button>
+                    <button class="title-button" id="post-login-2" onclick="location.href='./resources.html'" hidden>Resources</button>
+                    <button class="active title-button" onclick="location.href='./about.html'">About</button>
+                </div>
+                <div class="title-item-2-grid">
+                    <div class="title-item-2">
+                        <button class="title-login" onclick="location.href='./login.html'" id="nav-login" hidden>Login</button>
+                        <button class="title-login" onclick="logout()" id="nav-logout" hidden>Logout</button>
+                        <img class="login-image" src="../images/empty-profile.jpg" alt="Profile">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid-container">
+            <div class="about-image-1">
+                <img src="../images/image-panel/collegeins-graduate-banner.jpg" alt="A recent college graduate smiling.">
+            </div>
+            <div class="content-area-banner">
+                <div class="about-item-1 bubble">
+                    <h3>Accessibility</h3>
+                    <p>
+                        CollegeIns is designed to uphold accessibility to the highest standard for all students. All content
+                        is designed to be screen-reader friendly, includes alternative text, uses clear and concise headings, 
+                        supports overall keyboard navigation, and meets color contrast guidelines as well as ADA compliance.
+                        Typography always stays readable with 12px body text and 16px headings, aswell with fonts like
+                        Roboto, or Lato.
+                    </p>
+                </div>
+                <div class="about-item-2 bubble">
+                    <h3>Style Guide</h3>
+                    <p>
+                        <strong>Font Sizes:</strong> 16px paragraphs, 48px headings<br>
+                        <strong>Fonts:</strong> Cormorant Garamond, Playfair Display Italic, Noto Serif JP<br>
+                        <strong>Primary Color: </strong><span class="primary-color"></span><br>
+                        <strong>Secondary Colors: </strong><span class="secondary-color-1"></span> <span class="secondary-color-2"></span> <span class="secondary-color-3"></span> <span class="secondary-color-4"></span> <span class="secondary-color-5"></span> <span class="secondary-color-6"></span> <span class="secondary-color-7"></span> <span class="secondary-color-8"></span> <span class="secondary-color-9"></span> <span class="secondary-color-10"></span><br>
+                        <strong>Layout:</strong> Grid / Flex<br>
+                        <strong>Links:</strong> No decorations, custom hover colors
+                    </p>
+                </div>
+
+                <div class="about-item-3 bubble">
+                    <h3>Project Scope</h3>
+                    <p>
+                        This prototype includes the home page, dashboard, user account features, summary reports,
+                        analytics, and resource pages. Live data, mobile versions, and additional functions will be
+                        completed in future updates.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <div class="footer-area">
+                <a href="../index.html" class="footer-link-1">Home</a>
+                <a href="./dashboard.html" class="footer-link-2">Dashboard</a>
+                <a href="./summary.html" class="footer-link-3">Summary (Login required)</a>
+                <a href="./resources.html" class="footer-link-4">Resources (Login required)</a>
+                <a href="./login.html" class="footer-link-5">Login / Sign up</a>
+                <a href="./about.html" class="footer-link-6">About us</a>
+                <a href="./staff.html" class="footer-link-7">Staff directory</a>
+                <a href="./contact.html" class="footer-link-8">Contact us</a>
+            </div>
+        </footer>
+
+        <script src="../js/index.js"></script>
+    </body>
+</html>
